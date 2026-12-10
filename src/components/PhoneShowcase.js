@@ -62,7 +62,7 @@ export default function PhoneShowcase() {
               {/* screen 1 — map */}
               <div className="phs__screen" ref={el => screensRef.current[0] = el}>
                 <div className="phs__screen-header">
-                  <span className="phs__screen-title">suitx  VPN</span>
+                  <span className="phs__screen-title">Bypass365 VPN</span>
                   <span className="phs__screen-status"><span className="phs__screen-dot" /> Connected</span>
                 </div>
                 <div className="phs__map">
@@ -110,7 +110,7 @@ export default function PhoneShowcase() {
               {/* screen 3 — connected */}
               <div className="phs__screen" ref={el => screensRef.current[2] = el}>
                 <div className="phs__screen-header">
-                  <span className="phs__screen-title">suitx  VPN</span>
+                  <span className="phs__screen-title">Bypass365 VPN</span>
                   <span className="phs__screen-badge phs__screen-badge--green">Secured</span>
                 </div>
                 <div className="phs__connected">
@@ -138,7 +138,7 @@ export default function PhoneShowcase() {
           <div className="phs__eyebrow-wrap">
             <span className="phs__eyebrow">🔒 VPN App Experience</span>
           </div>
-          <h2 className="phs__section-title">See suitx  <span className="glow-text">in Action</span></h2>
+          <h2 className="phs__section-title">See Bypass365 <span className="glow-text">in Action</span></h2>
 
           <div className="phs__steps">
             {SCREENS.map((s, i) => (

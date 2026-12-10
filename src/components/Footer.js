@@ -17,7 +17,7 @@ export default function Footer() {
             onClick={() => scrollToSection("home")}
             aria-label="Back to top"
           >
-            <img src={BRAND_LOGO} alt="Suite-X" className="footer__logo-img" />
+            <img src={BRAND_LOGO} alt="Bypass365" className="footer__logo-img" />
           </button>
           <p className="footer__tagline">
             Military-grade VPN protection for everyone. Browse freely, stay anonymous, stay safe.
@@ -45,7 +45,7 @@ export default function Footer() {
       <div className="footer__bottom">
         <div className="footer__divider" />
         <div className="footer__bottom-inner">
-          <span>© {new Date().getFullYear()} suiteX Inc. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Bypass365. All rights reserved.</span>
           <span>🔒 Your privacy is our mission</span>
         </div>
       </div>

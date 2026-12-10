@@ -4,7 +4,7 @@ import { BRAND_LOGO } from "../data";
 import "./Preloader.css";
 
 const STEPS = [
-  { text: "Initializing suitx ...",         icon: "🔒", progress: 15  },
+  { text: "Initializing Bypass365 ...",     icon: "🔒", progress: 15  },
   { text: "Establishing Tunnel...",         icon: "🌐", progress: 35  },
   { text: "Applying AES-256 Encryption...", icon: "🔐", progress: 55  },
   { text: "Masking Your IP Address...",     icon: "🛡️", progress: 75  },
@@ -161,7 +161,7 @@ export default function Preloader({ onDone }) {
                 }}
                 transition={{ duration: 2, repeat: Infinity }}
               >
-                <img src={BRAND_LOGO} alt="Suite-X" className="pre__shield-logo" />
+                <img src={BRAND_LOGO} alt="Bypass365" className="pre__shield-logo" />
               </motion.div>
             </div>
             <motion.p

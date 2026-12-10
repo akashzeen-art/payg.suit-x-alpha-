@@ -7,7 +7,7 @@ import "./ProductModal.css";
 const MODAL_DATA = {
   1: {
     headline: "8 Servers. 4 Continents. Total Privacy.",
-    about: "SuitX VPN is built for Windows and Android with military-grade encryption. Connect across 8 global servers spanning 4 continents — your identity stays hidden, your freedom stays unlimited.",
+    about: "Bypass365 VPN is built for Windows and Android with military-grade encryption. Connect across 8 global servers spanning 4 continents — your identity stays hidden, your freedom stays unlimited.",
     highlights: [
       { icon: "🌍", title: "8 Servers • 4 Continents", desc: "Fast, reliable servers across four continents worldwide." },
       { icon: "💻", title: "Windows App",                desc: "Full-featured desktop client built for Windows PCs." },
@@ -25,7 +25,7 @@ const MODAL_DATA = {
   },
   2: {
     headline: "Windows Protection. Always On.",
-    about: "SuitX Antivirus is built exclusively for Windows — real-time scanning blocks viruses, ransomware, and spyware before they land, without slowing your PC down.",
+    about: "Bypass365 Antivirus is built exclusively for Windows — real-time scanning blocks viruses, ransomware, and spyware before they land, without slowing your PC down.",
     highlights: [
       { icon: "🪟", title: "Windows Only",                  desc: "Purpose-built for Windows 10 and Windows 11." },
       { icon: "🦠", title: "Real-time Malware Detection",   desc: "Catches viruses, ransomware, and spyware on contact." },

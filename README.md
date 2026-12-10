@@ -1,4 +1,4 @@
-# suitx  - Product Showcase Website
+# Bypass365 - Product Showcase Website
 
 A modern, animated React website showcasing 5 products: VPN (featured), Antivirus, WiFi Extender, OTT, and Quiz Contest.
 

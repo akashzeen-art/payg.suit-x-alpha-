@@ -10,7 +10,7 @@ export function PanelVisual({ id, accent, accent2, accent3 }) {
       <div className="pv__vpn-phone">
         <div className="pv__vpn-notch" />
         <div className="pv__vpn-screen">
-          <div className="pv__vpn-appbar">suitx  VPN</div>
+          <div className="pv__vpn-appbar">Bypass365 VPN</div>
           <div className="pv__vpn-status">● NOT PROTECTED</div>
           <div className="pv__vpn-connect">
             <div className="pv__vpn-ring" />
@@ -142,7 +142,7 @@ export function ModalVisual({ id, accent, accent2, accent3 }) {
           <div className="pmv__vpn-screen">
             <div className="pmv__vpn-appbar">
               <span className="pmv__vpn-logo" style={{ background: `linear-gradient(135deg, ${accent}, ${accent3})` }}>⚡</span>
-              suitx  VPN
+              Bypass365 VPN
             </div>
             <div className="pmv__vpn-pill">● NOT PROTECTED</div>
             <div className="pmv__vpn-connect">

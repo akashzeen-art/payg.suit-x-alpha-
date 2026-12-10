@@ -1,4 +1,4 @@
-export const BRAND_LOGO = "/logo/suitxlogo.png";
+export const BRAND_LOGO = "/logo/Bypass365.png";
 
 export const products = [
   {
@@ -52,7 +52,7 @@ export const products = [
 ];
 
 export const heroData = {
-  brand: "suitx ",
+  brand: "Bypass365",
   headline: "One Platform,\nEndless Possibilities",
   subheadline:
     "Discover our powerful suite of products designed to keep you secure, entertained, fit, and sharp.",

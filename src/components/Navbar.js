@@ -37,7 +37,7 @@ export default function Navbar() {
           role="button"
           tabIndex={0}
         >
-          <img src={BRAND_LOGO} alt="Suite-X" className="navbar__brand-logo" />
+          <img src={BRAND_LOGO} alt="Bypass365" className="navbar__brand-logo" />
         </div>
 
         <ul className="navbar__links">

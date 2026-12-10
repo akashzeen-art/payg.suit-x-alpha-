@@ -36,7 +36,7 @@ export default function Features() {
         >
           <span className="features__eyebrow">🔒 VPN Security Suite</span>
           <h2 className="features__title">Engineered for <span className="glow-text">Total Privacy.</span></h2>
-          <p className="features__sub">Every layer of suitx  is built to keep your identity, data, and location completely private.</p>
+          <p className="features__sub">Every layer of Bypass365 is built to keep your identity, data, and location completely private.</p>
 
           <div className="features__live-bar">
             <div className="features__live-item">
