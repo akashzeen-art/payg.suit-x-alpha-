@@ -56,7 +56,7 @@ export default function App() {
 
   useEffect(() => {
     if (!state?.scrollTo && !state?.product) window.scrollTo(0, 0);
-  }, [pathname]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [pathname]);
 
   return (
     <>
