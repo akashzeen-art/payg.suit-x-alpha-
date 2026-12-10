@@ -1,14 +1,19 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { useLocation, useNavigate } from "react-router-dom";
 import { BRAND_LOGO } from "../data";
 import { scrollToSection, scrollToProductIndex } from "../utils/scrollToSection";
 import "./Navbar.css";
 
-const links = ["Home", "Features", "Products"];
+const links = ["Home", "Features", "Products", "About", "Contact"];
+const PAGE_ROUTES = { About: "/about", Contact: "/contact" };
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+  const navigate = useNavigate();
+  const onHome = pathname === "/";
 
   useEffect(() => {
     const fn = () => setScrolled(window.scrollY > 40);
@@ -17,9 +22,16 @@ export default function Navbar() {
   }, []);
 
   const goTo = (label) => {
-    if (label === "Products") scrollToProductIndex(0);
-    else scrollToSection(label);
     setMenuOpen(false);
+    if (PAGE_ROUTES[label]) {
+      navigate(PAGE_ROUTES[label]);
+    } else if (!onHome) {
+      navigate("/", label === "Home" ? undefined : { state: { scrollTo: label } });
+    } else if (label === "Products") {
+      scrollToProductIndex(0);
+    } else {
+      scrollToSection(label);
+    }
   };
 
   return (
@@ -32,8 +44,8 @@ export default function Navbar() {
       <div className="navbar__inner">
         <div
           className="navbar__brand"
-          onClick={() => scrollToSection("home")}
-          onKeyDown={(e) => e.key === "Enter" && scrollToSection("home")}
+          onClick={() => goTo("Home")}
+          onKeyDown={(e) => e.key === "Enter" && goTo("Home")}
           role="button"
           tabIndex={0}
         >
